@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"525 original, 500 after deduplication, 483 accepted, 17 quarantined","525 original, 500 after deduplication, 483 accepted, 17 quarantined; 0 exact duplicates remaining",PASS,Jupyter output: Normal Input Test: PASS
+T02,Missing or empty input,Empty input should be detected without processing records,Empty DataFrame detected; 0 records,PASS,Jupyter output: Empty Input Test: PASS; Number of Records: 0
+T03,Constraint violation,Invalid dates and missing unit prices should be quarantined,"10 invalid dates, 8 missing prices, 17 unique quarantined records",PASS,Jupyter output: Constraint Violation Test: PASS

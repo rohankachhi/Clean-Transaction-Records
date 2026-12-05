@@ -1,0 +1,6 @@
+Issue,Column,Records_Affected,Action,Status
+Exact Duplicate Records,All Columns,25,"Removed duplicates, kept first occurrence",Completed
+Invalid Dates,date,10,Moved records to quarantine,Completed
+Missing Unit Price,unit_price,8,Moved records to quarantine,Completed
+Category Formatting,category,483,Removed spaces and standardized capitalization,Completed
+Sales Calculation,sales_amount,444,Calculated quantity multiplied by unit_price for non-returned transactions,Completed
