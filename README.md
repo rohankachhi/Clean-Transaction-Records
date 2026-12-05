@@ -68,9 +68,16 @@ Three validation cases were performed:
 - Quarantined records require manual review.
 - No missing unit prices were estimated.
 - No business assumptions were made to modify transaction values.
-
+  
 ## 10. Reproducibility
 
-Run the Retail_Data_Cleaning.ipynb notebook using Jupyter Notebook.
-Ensure the input CSV files are available in the expected project folder.
-C:/Users/ASUS/OneDrive/Desktop/Internship_project/data-dictionary.xlsx
+
+1. Download or clone this GitHub repository.
+2. Install Python, Pandas, NumPy and Jupyter Notebook.
+3. Open the project folder in Jupyter Notebook.
+4. Open Retail_Data_Cleaning.ipynb.
+5. Ensure all input files are available in the project root folder.
+6. Run all notebook cells in sequence.
+
+**Repository Link:**
+https://github.com/rohankachhi/Clean-Transaction-Records
